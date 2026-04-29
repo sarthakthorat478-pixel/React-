@@ -1,0 +1,95 @@
+/* NAVBAR */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* LOGO */
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+  color: black;
+}
+
+/* SEARCH CENTER ALIGN */
+.search-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+/* SEARCH BAR */
+.search-bar {
+  width: 550px;
+  height: 45px;
+  padding: 0 20px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  outline: none;
+}
+
+/* NAV BUTTONS */
+.nav-buttons {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+/* COMMON BLACK BUTTON STYLE */
+.nav-btn,
+.cart-btn {
+  padding: 9px 18px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.nav-btn:hover,
+.cart-btn:hover {
+  background-color: #333;
+}
+
+/* MY ORDERS BUTTON */
+.myorders-btn {
+  position: relative;
+  padding: 9px 18px;
+  background-color: #e23744;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.myorders-btn:hover {
+  background-color: #c81d2c;
+}
+
+/* ORDER COUNT BADGE */
+.order-badge {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background: #ffd700;
+  color: #000;
+  font-size: 11px;
+  font-weight: 700;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
